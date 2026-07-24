@@ -1,0 +1,5 @@
+# 台灣光電氣膠變暗分析
+numpy>=1.26
+pandas>=2.0
+scipy>=1.11
+matplotlib>=3.8
