@@ -4,6 +4,8 @@
 −85，p < 0.0001；加上容量趨勢、晴空基準，甚至雲量控制之後，仍有 −50，p = 0.0004。
 看起來像一個乾淨、反直覺、對台灣很重要的發現。
 
+![the seductive result](figures/fig1_the_seductive_result.png)
+
 真正的答案是：它撐不過季節控制，這個相關是假的。
 
 ![collapse](figures/fig2_collapse_under_controls.png)
