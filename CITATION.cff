@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "台灣光電氣膠變暗檢驗 · Does aerosol dim Taiwan's solar power?"
+message: "如果這份分析對你有幫助，歡迎依下列方式引用。"
+type: software
+abstract: >-
+  用完全免金鑰的開放資料（NASA POWER 與台電）檢驗氣膠是否壓低台灣太陽光電發電。
+  天真估計看似很強，卻撐不過季節與容量的控制，是一份誠實的否定與完整的混淆稽核。
+authors:
+  - name: "thc1006"
+repository-code: "https://github.com/thc1006/taiwan-solar-dimming"
+url: "https://github.com/thc1006/taiwan-solar-dimming"
+license: MIT
+date-released: "2026-07-25"
+keywords:
+  - taiwan
+  - solar-power
+  - aerosol
+  - confounding
+  - open-data
