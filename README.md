@@ -130,7 +130,7 @@ run.py           端到端
 
 - **taiwan-solar-dimming**（本專案）— 光電 × 氣膠，死於季節同步
 - [taiwan-earthquake-fab](https://github.com/thc1006/taiwan-earthquake-fab) — 地震 × 晶圓廠，死於檢定力
-- [taiwan-riverbed-dust](https://github.com/thc1006/taiwan-riverbed-dust) — 河床揚塵 × PM10，死於順流向空間梯度
+- [taiwan-riverbed-dust](https://github.com/thc1006/taiwan-riverbed-dust) — 河床揚塵 × PM10，死於順風向空間梯度
 - [taiwan-vre-drought](https://github.com/thc1006/taiwan-vre-drought) — 電網備轉 × 再生能源，死於會計恆等式
 
 稽核清單見 [CONFOUND-AUDIT.md](CONFOUND-AUDIT.md)。
