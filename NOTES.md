@@ -39,6 +39,12 @@ MDE 約 6%，而台灣的預期效應約 2 ～ 5%。
 2. 晴天分層：只看低雲日、去季節、去容量。看似存活，但仍是跨季比較，保留它以展示這個陷阱。
 3. 月內配對與月固定效果：同時消掉季節與容量，這才是決定性檢驗。
 
+![the seductive result](figures/fig1_the_seductive_result.png)
+
+![why it collapses](figures/fig3_why_it_collapses.png)
+
+上圖是那個看似顯著的天真相關；下圖是季節同步，以及月內配對其實近乎擲硬幣。
+
 ## 檔案
 
 ```
